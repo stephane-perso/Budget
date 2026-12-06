@@ -1,5 +1,5 @@
 // Garde une copie de l'app pour l'ouvrir même sans réseau (réseau d'abord, cache en secours).
-const C='budget-v2';
+const C='budget-v3';
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['./','index.html','manifest.json','icon-192.png'])))});
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch',e=>{
